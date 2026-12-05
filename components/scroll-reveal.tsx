@@ -3,9 +3,9 @@ import {useEffect} from 'react';
 import {usePathname} from 'next/navigation';
 
 const selector=[
- '.hero-copy > *','.hero-poster','.festival-intro > *','.public-page-heading > *',
- '.editorial-heading','.competition-card','.participant-banner','.about-intro > *','.about-prose > p','.about-story',
- '.timeline-section-heading > *','.timeline-grid > li','.sponsor-grid > div','.committee-grid > article',
+ '.hero-copy > *','.festival-intro > *','.public-page-heading > *',
+ '.editorial-heading','.fx-section-head','.competition-card','.participant-banner','.about-intro > *','.about-prose > p','.about-story',
+ '.timeline-section-heading > *','.faq-aside > *','.faq-list > details','.timeline-grid > li','.sponsor-grid > div','.committee-grid > article',
  '.public-main .public-panel','.flashback-intro > *','.flashback-group > h4','.past-gallery > button',
  '.competition-detail h1','.competition-detail article > section','.competition-contacts'
 ].join(',');
